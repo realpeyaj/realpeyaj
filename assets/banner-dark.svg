@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" width="720" height="200" role="img" aria-label="Peyaj — Structural Design and Software Development">
+  <rect x="0.5" y="0.5" width="719" height="199" rx="10" fill="#0d1117" stroke="#30363d" />
+  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">
+    <text xml:space="preserve" font-size="18" font-weight="700" fill="#e6edf3">
+      <tspan x="44" y="46"> ____                   _ </tspan>
+      <tspan x="44" y="67">|  _ \ ___ _   _  __ _ (_)</tspan>
+      <tspan x="44" y="88">| |_) / _ \ | | |/ _` || |</tspan>
+      <tspan x="44" y="109">|  __/  __/ |_| | (_| || |</tspan>
+      <tspan x="44" y="130">|_|   \___|\__, |\__,_|/ |</tspan>
+      <tspan x="44" y="151">           |___/     |__/ </tspan>
+    </text>
+    <text x="44" y="179" font-size="13" fill="#8b949e"><tspan fill="#58a6ff" font-weight="700">$</tspan> peyaj</text>
+    <text x="676" y="179" font-size="13" text-anchor="end" fill="#8b949e">Structural Design &amp; Software Development</text>
+  </g>
+</svg>

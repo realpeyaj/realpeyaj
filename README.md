@@ -1,14 +1,13 @@
-### Peyaj
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="/assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="/assets/banner-light.svg">
+  <img alt="Peyaj ASCII banner" src="/assets/banner-dark.svg" width="100%">
+</picture>
 
-An engineering student balancing a passion for structural design with a love for software development and coding.
+An undergraduate **Civil Engineering** student based in the **Philippines (GMT+8)**, balancing a passion for structural design with a love for software development and coding.
 
-<br/>
+## Links
 
-<img src="https://api.iconify.design/sidekickicons/compass.svg?color=%2358a6ff" width="16" height="16" align="center" alt="compass" /> **Course:** Undergraduate Civil Engineering  
-<img src="https://api.iconify.design/sidekickicons/computer-laptop.svg?color=%2358a6ff" width="16" height="16" align="center" alt="laptop" /> **Focus:** Structural Design & Software Development  
-<img src="https://api.iconify.design/sidekickicons/pin.svg?color=%2358a6ff" width="16" height="16" align="center" alt="location" /> **Location:** Philippines (GMT+8)  
-<img src="https://api.iconify.design/sidekickicons/arrow-bottom-left-on-square.svg?color=%2358a6ff" width="16" height="16" align="center" alt="website" /> **Website:** [peyajofficial.space](https://peyajofficial.space)
-
-<br/>
-
-![Metrics](/github-metrics.svg)
+<p>
+  <a href="https://peyajofficial.space" title="Website — peyajofficial.space"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/sidekickicons/compass.svg?color=%23e6edf3&height=28"><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/sidekickicons/compass.svg?color=%2324292f&height=28"><img alt="Website" src="https://api.iconify.design/sidekickicons/compass.svg?color=%2324292f&height=28" height="28"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/realpeyaj" title="GitHub — @realpeyaj"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/simple-icons/github.svg?color=%23e6edf3&height=28"><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/simple-icons/github.svg?color=%2324292f&height=28"><img alt="GitHub" src="https://api.iconify.design/simple-icons/github.svg?color=%2324292f&height=28" height="28"></picture></a>
+</p>
